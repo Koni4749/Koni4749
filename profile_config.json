@@ -1,0 +1,65 @@
+{
+  "github_login": "Koni4749",
+  "display_name": "Koni_4749",
+  "subtitle": "",
+  "bio_lines": [
+    "Mathematics Education · Formal Proofs & Code"
+  ],
+  "affiliation_code": "",
+  "affiliation_text": "",
+  "corners": {},
+  "palette": {
+    "accent": "#dc531a",
+    "accent_soft": "#e87846",
+    "gold": "#c99449",
+    "slate": "#8492a0",
+    "light_ink": "#1c1714",
+    "light_muted": "#5d4f46",
+    "light_mist_a": "#dc531a",
+    "light_mist_b": "#8c9aa8",
+    "dark_ink": "#f3ece3",
+    "dark_muted": "#cabdb2",
+    "dark_mist_a": "#dc531a",
+    "dark_mist_b": "#6e7d8c"
+  },
+  "portrait": {
+    "source_path": "source/avatar.jpg",
+    "hero_source_path": "source/hero_full.png",
+    "avatar_cx_norm": 0.4282,
+    "avatar_cy_norm": 0.3319,
+    "face_x": 0.3665,
+    "face_y": 0.3056,
+    "gamma": 1.06
+  },
+  "fonts": {
+    "display": "C:/Windows/Fonts/ONYX.TTF",
+    "titling": "C:/Windows/Fonts/PERTILI.TTF",
+    "mono": "C:/Windows/Fonts/consola.ttf"
+  },
+  "projects": [],
+  "stack": [
+    { "id": "typescript", "label": "TypeScript" },
+    { "id": "javascript", "label": "JavaScript" },
+    { "id": "python", "label": "Python" },
+    { "id": "lean", "label": "Lean" }
+  ],
+  "contact": {
+    "discord": "Koni_4749",
+    "email": "Earthrise_06@inu.ac.kr"
+  },
+  "activity": {
+    "timezone_label": "KST",
+    "timezone_offset_hours": 9,
+    "sample_hours": [42, 28, 15, 7, 4, 2, 3, 8, 16, 29, 44, 51, 38, 49, 63, 71, 66, 58, 47, 54, 79, 96, 114, 88],
+    "sample_languages": [
+      ["Python", 38.5],
+      ["TypeScript", 27.0],
+      ["JavaScript", 21.5],
+      ["Lean", 13.0]
+    ]
+  },
+  "hits_badge": {
+    "enabled": true,
+    "label": "views"
+  }
+}
